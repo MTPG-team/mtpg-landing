@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Your Home's Number | Andrew Meyer, MillTown Property Group</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#101010;--paper:#fff;--mist:#f4f4f4;--line:#e3e3e3;--mute:#6b6b6b;--soft:#A0A0A0;--gold:#AF9636}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;font-size:17px;padding-bottom:76px}
+.wrap{max-width:780px;margin:0 auto;padding:0 22px}
+.dark{background:var(--ink);color:#fff}
+/* top bar */
+.bar{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logos{display:flex;align-items:center;gap:14px}
+.logos img{height:34px;width:auto}
+.bar a{color:#fff;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap}
+/* hero */
+.hero{padding:26px 0 44px;text-align:center}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:16px}
+h1{font-size:clamp(30px,6.2vw,52px);font-weight:800;line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+h1 span{display:block}
+h1 .accent{box-shadow:inset 0 -3px 0 var(--gold);display:inline}
+.lede{font-size:clamp(16px,2.3vw,19px);color:#e3e3e3;max-width:560px;margin:18px auto 26px;text-wrap:pretty}
+.video{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000 center/cover no-repeat;border:1px solid #2b2b2b;cursor:pointer;display:block;width:100%}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{position:absolute;inset:0;margin:auto;width:76px;height:76px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+.play::after{content:"";border-left:22px solid var(--ink);border-top:14px solid transparent;border-bottom:14px solid transparent;margin-left:6px}
+.vcap{font-size:13px;color:var(--soft);margin-top:10px}
+.cta-row{margin-top:26px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.btn{display:inline-block;width:100%;max-width:440px;text-align:center;text-decoration:none;font:800 19px Montserrat,Arial,sans-serif;padding:19px 22px;border-radius:12px;border:2px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer}
+.dark .btn{background:#fff;color:var(--ink);border-color:#fff}
+.btn:focus-visible,.video:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.under{font-size:14px;color:var(--soft)}
+.under a{color:#fff;font-weight:700}
+/* sections */
+section{padding:54px 0}
+h2{font-size:clamp(24px,4.2vw,34px);font-weight:800;line-height:1.15;text-align:center;text-wrap:balance;margin-bottom:12px}
+h2.rule::after{content:"";display:block;width:56px;height:3px;background:var(--gold);margin:14px auto 0}
+.intro{text-align:center;color:var(--mute);max-width:560px;margin:0 auto 28px;text-wrap:pretty}
+.mist{background:var(--mist)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tile{background:#fff;border-radius:12px;padding:20px 18px;border-top:4px solid var(--gold)}
+.tile .big{font-size:40px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.tile p{margin-top:10px;font-size:15px}
+.tile small{display:block;margin-top:8px;font-size:12px;color:var(--mute)}
+.red{color:#c62828}
+.punch{text-align:center;font-weight:700;font-size:19px;margin-top:26px;text-wrap:balance}
+/* offer */
+.stack{list-style:none;max-width:600px;margin:0 auto}
+.stack li{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.stack li:last-child{border-bottom:0}
+.n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--gold);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.stack b{display:block;font-size:19px}
+.stack span{color:var(--mute);font-size:16px}
+.promise{max-width:600px;margin:26px auto 0;border-radius:14px;padding:26px 24px;text-align:center}
+.promise{border-left:5px solid var(--gold)}
+.promise b{display:block;font-size:24px;font-weight:800;margin-bottom:6px;color:var(--gold)}
+.promise p{color:#e3e3e3}
+/* about */
+.about{display:flex;gap:22px;align-items:center;max-width:640px;margin:0 auto}
+.about img{width:120px;height:120px;border-radius:50%;object-fit:cover;flex-shrink:0}
+.about h3{font-size:20px;font-weight:800;margin-bottom:6px}
+.about p{font-size:16px}
+.about small{display:block;color:var(--mute);font-size:13px;margin-top:8px}
+/* form */
+form{border-top:5px solid var(--gold);max-width:560px;margin:0 auto;background:#fff;color:var(--ink);border-radius:16px;padding:26px 22px}
+label{display:block;font-size:14px;font-weight:700;margin:14px 0 6px}
+label i{font-weight:500;font-style:normal;color:var(--mute)}
+input,textarea{width:100%;padding:15px;border-radius:10px;border:1.5px solid #cfcfcf;background:#fff;color:var(--ink);font:500 17px Montserrat,Arial,sans-serif}
+form .btn{max-width:none;margin-top:20px}
+.fine{font-size:12px;color:var(--mute);margin-top:12px;text-align:center}
+/* faq */
+.faq{max-width:600px;margin:0 auto}
+.faq div{padding:18px 0;border-bottom:1px solid var(--line)}
+.faq b{display:block;font-size:18px;margin-bottom:4px}
+.faq p{color:#333}
+/* footer */
+.tag{text-align:center;padding:22px;font-weight:700;font-size:15px}
+.tag span{color:var(--soft)}
+.foot{font-size:11.5px;color:var(--mute);text-align:center;padding:22px 0 30px;max-width:640px;margin:0 auto}
+/* sticky */
+.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--ink);padding:10px 14px;display:flex;gap:10px;z-index:9;border-top:1px solid #2b2b2b}
+.sticky a{flex:1;text-align:center;text-decoration:none;font-weight:800;font-size:16px;padding:14px 8px;border-radius:10px}
+.sticky .a{background:#fff;color:var(--ink)}
+.sticky .b{color:#fff;border:1.5px solid #555}
+@media(min-width:760px){h1{font-size:35px}h1 span{white-space:nowrap}}
+@media(min-width:641px){.sticky{display:none}body{padding-bottom:0}}
+@media(max-width:640px){.tiles{grid-template-columns:1fr}.about{flex-direction:column;text-align:center}.logos img{height:28px}section{padding:44px 0}}
+</style>
+</head>
+<body>
+
+<header class="dark">
+  <div class="wrap">
+    <div class="bar">
+      <div class="logos"><img src="/report-assets/mt_white.png" alt="MillTown Property Group"><img src="/report-assets/exp_white.png" alt="eXp Realty, Brokerage"></div>
+      <a href="tel:+15198314800">519-831-4800</a>
+    </div>
+    <div class="hero">
+      <p class="eyebrow">You got the price report. This is step two.</p>
+      <h1><span>Your report priced the neighbourhood.</span><span>Now let's price <em class="accent" style="font-style:normal">your house.</em></span></h1>
+      <p class="lede">I'll walk through your home and tell you yours. Free. You never have to sell with us.</p>
+
+      <button class="video" id="vid" type="button" aria-label="Play video: Before you ask what your home is worth" style="background-image:url(https://i.ytimg.com/vi/9dKgQ064p_E/maxresdefault.jpg)"><span class="play"></span></button>
+      <p class="vcap">Watch first: "Before you ask what your home is worth"</p>
+
+      <div class="cta-row">
+        <a class="btn" href="#get-my-number">Get my number</a>
+        <p class="under">Or call or text Andrew: <a href="tel:+15198314800">519-831-4800</a></p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>A website can't see inside your house.</h2>
+    <p class="intro">Your report shows what homes near you sold for. Where yours lands depends on size, updates, the basement and the lot. That's the part a quick visit answers.</p>
+  </div>
+</section>
+
+<section class="mist">
+  <div class="wrap">
+    <h2 class="rule">Everyone has a number for your home. Who's right?</h2>
+    <p class="intro">Real local sales. Not opinions.</p>
+    <div class="tiles">
+      <div class="tile"><div class="big">69%</div><p><b><span class="red">Longer</span> to sell than the listing shows.</b> The listing says 26 days. The truth is 44.</p></div>
+      <div class="tile"><div class="big" style="color:#c62828;white-space:nowrap">&minus;$84,000</div><p><b>What listing too high typically costs the seller.</b> It happens to the 70% of homes listed incorrectly.</p></div>
+      <div class="tile"><div class="big">63%</div><p><b>Of listings <span class="red">failed to sell.</span></b> They came off the market with no sale.</p></div>
+    </div>
+    <p class="punch">The price and the plan on day one make the difference.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="rule">Here's what you get.</h2>
+    <p class="intro">Three things. All free.</p>
+    <ol class="stack">
+      <li><span class="n">1</span><div><b>I walk through your home.</b><span>I look at what an online tool can't.</span></div></li>
+      <li><span class="n">2</span><div><b>I give you your number.</b><span>Built for your house, not the street.</span></div></li>
+      <li><span class="n">3</span><div><b>I keep tracking it for you.</b><span>So you always know what it's worth.</span></div></li>
+    </ol>
+    <div class="promise dark">
+      <b>It's free.</b>
+      <p>You never have to sell with us.<br>And you never have to pay us.</p>
+    </div>
+  </div>
+</section>
+
+<section class="mist">
+  <div class="wrap">
+    <div class="about">
+      <img src="/report-assets/andrew.jpg" alt="Andrew Meyer">
+      <div>
+        <h3>Why my number is different</h3>
+        <p>I'm an investor who holds a licence. I buy homes with my own money, so I can't afford to guess on the numbers.</p>
+        <p style="margin-top:8px">When I tell you what a home is worth, I'm telling you what I'd pay.</p>
+        <small>Andrew Meyer · REALTOR® and Partner, MillTown Property Group · eXp Realty, Brokerage</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="get-my-number">
+  <div class="wrap">
+    <h2 class="rule">Get my number</h2>
+    <p class="intro" style="color:#e3e3e3">Tell us where to reach you. We'll get to you as soon as we can.</p>
+    <form id="lead-form" method="post" action="/api/report-lead" novalidate>
+      <input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+      <label for="fn" style="margin-top:0">First name</label><input id="fn" name="first_name" autocomplete="given-name" required>
+      <label for="ln">Last name</label><input id="ln" name="last_name" autocomplete="family-name" required>
+      <label for="a">Home address</label><input id="a" name="address" autocomplete="street-address" required>
+      <label for="p">Phone</label><input id="p" name="phone" type="tel" autocomplete="tel" required>
+      <label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required>
+      <label for="w">Best days or times for a walk-through <i>(optional)</i></label><textarea id="w" name="notes" rows="2"></textarea>
+      <button class="btn" type="submit" style="background:#101010;color:#fff;border-color:#101010">Get my number</button>
+      <p class="fine" id="form-error" role="alert" style="display:none;color:#c62828;font-size:14px">That didn't send. Please try again, or call or text Andrew at 519-831-4800.</p>
+      <p class="fine">Free. No sign or listing needed. By sending this, you agree that Andrew Meyer and MillTown Property Group may contact you by phone, text or email about your home. You can opt out at any time.</p>
+    </form>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Fair questions</h2>
+    <div class="faq">
+      <div><b>Do I have to be selling?</b><p>No. Most people just want to know where they stand. Even if a move is years away.</p></div>
+      <div><b>What does it cost?</b><p>Nothing. Not now, not later.</p></div>
+      <div><b>What's the catch?</b><p>There isn't one. If you sell one day, I hope you think of me. That's it.</p></div>
+      <div><b>Is this an appraisal?</b><p>No. It's the price range I'd expect your home to sell in, based on real sales and what I see inside.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="dark tag">We don't guess. We analyze. <span>And we sell homes with a proven, repeatable system.</span></div>
+<div class="wrap"><p class="foot">Andrew Meyer, REALTOR® and Partner · MillTown Property Group · eXp Realty, Brokerage · 519-831-4800 · andrew@listwithandrew.ca<br><br>Sources: MLS® sales held by MillTown Property Group, September to November 2026. Days to sell: Guelph, median of 363 sales; the listing showed 26 days, and 44 once relists are counted. Failed to sell: Guelph, 619 listings came off the market unsold vs 357 sold; a home that relisted counts each time, and some sold later. Price: Wellington County and Guelph homes sold September to November 2026 (659 sales). 7 in 10 sold for at least 3% under their first asking price; the typical gap for them was $84,000. "Listed incorrectly" means the home was listed and then sold for at least 3% under its first, original asking price. Your price report is not an appraisal or an opinion of value of your home. Not intended to solicit properties already listed for sale, or buyers or sellers currently under contract with a brokerage.</p></div>
+
+<nav class="sticky" aria-label="Quick actions">
+  <a class="a" href="#get-my-number">Get my number</a>
+</nav>
+
+<script>
+document.getElementById('vid').addEventListener('click',function(){
+  var f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/9dKgQ064p_E?autoplay=1&rel=0';
+  f.title='Before you ask what your home is worth';
+  f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;
+  this.replaceChildren(f);
+});
+
+// Intake form: posts JSON to the site's own endpoint, then goes to the thank-you page.
+var form=document.getElementById('lead-form'),err=document.getElementById('form-error');
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  if(!form.checkValidity()){form.reportValidity();return;}
+  var d=Object.fromEntries(new FormData(form).entries());
+  if(d.company){location.href='/report/thanks/';return;} // bot trap
+  delete d.company;
+  d.source='Price Report';d.tag='Price report';d.page=location.href;d.submitted_at=new Date().toISOString();
+  var btn=form.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='Sending...';err.style.display='none';
+  fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+    .then(function(res){if(!res.ok)throw new Error(res.status);location.href='/report/thanks/';})
+    .catch(function(){btn.disabled=false;btn.textContent='Get my number';err.style.display='block';});
+});
+</script>
+</body>
+</html>
